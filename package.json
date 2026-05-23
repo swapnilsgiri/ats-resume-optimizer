@@ -1,0 +1,25 @@
+{
+  "name": "ats-resume-optimizer",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "services"
+  ],
+  "scripts": {
+    "dev": "npm --workspace frontend run dev",
+    "build": "npm --workspace frontend run build",
+    "start": "npm --workspace frontend run start",
+    "test": "vitest run",
+    "typecheck": "npm --workspace services run typecheck && npm --workspace backend run typecheck && npm --workspace frontend run typecheck"
+  },
+  "overrides": {
+    "postcss": "^8.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5",
+    "vitest": "^4.1.5"
+  }
+}
